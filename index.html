@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demande suppression données - RGPD</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f6f8fa;
+            color: #24292e;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-top: 20px;
+        }
+        h1 { 
+            color: #2c3e50;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #34495e;
+            margin: 25px 0 15px 0;
+        }
+        .email-box {
+            background: #f8f9fa;
+            border-left: 4px solid #3498db;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        .email-link {
+            display: inline-block;
+            background: #e74c3c;
+            color: white;
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            font-weight: bold;
+            margin: 10px 0;
+            transition: background 0.3s;
+        }
+        .email-link:hover {
+            background: #c0392b;
+        }
+        ul {
+            margin-left: 20px;
+            margin-bottom: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            color: #666;
+            font-size: 14px;
+        }
+        @media (max-width: 600px) {
+            body { padding: 10px; }
+            .container { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔒 Demande de suppression de données personnelles</h1>
+        
+        <p><strong>Conformément au Règlement Général sur la Protection des Données (RGPD, Article 17)</strong>, vous avez le droit de demander l'effacement de vos données personnelles.</p>
+        
+        <h2>📧 Faire une demande</h2>
+        
+        <div class="email-box">
+            <p><strong>Envoyez votre demande à :</strong></p>
+            <a href="mailto:kevinzongo1002@gmail.com?subject=Demande%20de%20suppression%20de%20données%20RGPD&body=Bonjour,%0D%0A%0D%0AJe souhaite exercer mon droit à l'effacement de mes données personnelles.%0D%0A%0D%0AInformations nécessaires :%0D%0A- Nom et prénom :%0D%0A- Email associé :%0D%0A- Nature des données concernées :%0D%0A%0D%0ACordialement," 
+               class="email-link">
+               ✉️ Envoyer un email à kevinzongo1002@gmail.com
+            </a>
+            <p style="margin-top: 10px; font-size: 14px; color: #666;">
+                Ce lien ouvre votre client de messagerie avec un modèle pré-rempli.
+            </p>
+        </div>
+        
+        <h2>📋 Informations requises</h2>
+        <p>Pour traiter votre demande rapidement, merci d'inclure :</p>
+        <ul>
+            <li>Votre <strong>nom et prénom</strong> complet</li>
+            <li>L'<strong>adresse email</strong> associée à vos données</li>
+            <li>La <strong>nature des données</strong> que vous souhaitez supprimer</li>
+            <li>Toute information permettant de vous identifier</li>
+        </ul>
+        
+        <h2>⏱️ Engagement</h2>
+        <p>Nous nous engageons à :</p>
+        <ul>
+            <li>Répondre à votre demande sous <strong>30 jours maximum</strong></li>
+            <li>Vous confirmer la suppression de vos données</li>
+            <li>Traiter votre demande gratuitement</li>
+        </ul>
+        
+        <h2>ℹ️ Informations complémentaires</h2>
+        <p>Pour plus d'informations sur vos droits :</p>
+        <ul>
+            <li><a href="https://www.cnil.fr/fr/reglement-europeen-protection-donnees" target="_blank">Site officiel de la CNIL</a></li>
+            <li><a href="https://www.cnil.fr/fr/le-droit-a-leffacement-droit-a-loubli" target="_blank">Le droit à l'effacement</a></li>
+        </ul>
+        
+        <div class="footer">
+            <p>Ce service est conforme au RGPD (Règlement UE 2016/679)</p>
+            <p>Dernière mise à jour : <span id="current-date"></span></p>
+        </div>
+    </div>
+
+    <script>
+        // Affiche la date actuelle
+        const now = new Date();
+        const options = { day: '2-digit', month: '2-digit', year: 'numeric' };
+        document.getElementById('current-date').textContent = 
+            now.toLocaleDateString('fr-FR', options);
+    </script>
+</body>
+</html>
